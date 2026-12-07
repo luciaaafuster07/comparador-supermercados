@@ -30,8 +30,8 @@ Además, el usuario puede especificar la cantidad del envase, excluir determinad
 
 - `funciones_auxiliares.py`: contiene las funciones de extracción, filtrado, normalización y comparación de productos.
 - `proyecto_atd_bueno.py`: contiene la función principal que gestiona las dos opciones del programa.
-- `servidor.ipynb`: recibe y procesa las peticiones del cliente.
-- `cliente.ipynb`: permite al usuario introducir los productos y visualizar los resultados.
+- `servidor.py`: recibe y procesa las peticiones del cliente.
+- `cliente.py`: permite al usuario introducir los productos y visualizar los resultados.
 
 ## Ejecución del programa
 
