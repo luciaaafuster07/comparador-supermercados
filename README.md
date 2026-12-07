@@ -36,8 +36,8 @@ Además, el usuario puede especificar la cantidad del envase, excluir determinad
 ## Ejecución del programa
 
 1. Descargar los archivos del repositorio y guardarlos en la misma carpeta.
-2. Ejecutar el notebook `servidor.ipynb`.
-3. Ejecutar el notebook `cliente.ipynb` sin detener el servidor.
+2. Ejecutar el archivo `servidor.py`.
+3. Ejecutar el archivo `cliente.py` sin detener el servidor.
 4. Seleccionar una de las dos opciones e introducir los productos deseados.
 5. Esperar a que el programa muestre los resultados de la comparación.
 
